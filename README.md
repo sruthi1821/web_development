@@ -9,7 +9,7 @@ This project was developed during my web development internship.
 - CSS
 
 ## Project Description
-A personal portfolio-style website showcasing web design skills, responsive layout, and basic JavaScript interactivity.
+A personal portfolio-style website showcasing web design skills, responsive layout.
 
 
 
